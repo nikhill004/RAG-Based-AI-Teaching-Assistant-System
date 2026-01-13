@@ -1,0 +1,135 @@
+[
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 0.0,
+        "end": 2.62,
+        "text": " Everyone writes text on such images."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 2.62,
+        "end": 6.12,
+        "text": " Come, I'll teach you how to put image inside the text."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 6.12,
+        "end": 9.22,
+        "text": " First of all, we'll write the name of our channel in div."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 9.22,
+        "end": 12.620000000000001,
+        "text": " We'll set the height width of the body to 100%"
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 12.620000000000001,
+        "end": 14.620000000000001,
+        "text": " and set the div property."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 14.620000000000001,
+        "end": 16.62,
+        "text": " We'll keep the font family as sans serif."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 16.62,
+        "end": 20.62,
+        "text": " I'll give font size 80px, font width 800px"
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 20.62,
+        "end": 25.62,
+        "text": " and I'll put the background image which is downloaded in my PC."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 25.62,
+        "end": 27.62,
+        "text": " We'll cover the background size."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 27.62,
+        "end": 31.62,
+        "text": " This will cover the entire div container without repetition."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 31.62,
+        "end": 34.620000000000005,
+        "text": " Even if we have to stretch the image."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 34.620000000000005,
+        "end": 36.620000000000005,
+        "text": " We'll center the background position."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 36.620000000000005,
+        "end": 39.620000000000005,
+        "text": " We'll keep the background clip text."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 39.620000000000005,
+        "end": 42.620000000000005,
+        "text": " This defines how far the background should extend."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 42.620000000000005,
+        "end": 46.620000000000005,
+        "text": " Now we'll write Webkit Background Clip Text."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 46.620000000000005,
+        "end": 49.620000000000005,
+        "text": " This clips the background to the text shape."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 49.620000000000005,
+        "end": 52.620000000000005,
+        "text": " And last property color equal to transparent"
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 52.620000000000005,
+        "end": 54.620000000000005,
+        "text": " because we have to remove the black color of the text."
+    },
+    {
+        "number": "1",
+        "title": "How to Put Images Inside Text ",
+        "start": 54.62,
+        "end": 57.62,
+        "text": " And all set. Follow for more such cool tips."
+    }
+]
