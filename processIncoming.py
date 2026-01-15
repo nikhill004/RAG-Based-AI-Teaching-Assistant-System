@@ -15,6 +15,16 @@ def create_embedding(text_list):
     embedding = r.json()["embeddings"] 
     return embedding
 
+def inference(prompt):
+    r=requests.post("http://localhost:11434/api/generate",json={
+        "model":"llama3.2",
+        "prompt":prompt,
+        "stream":False
+    })
+
+    response=r.json()
+    return response
+
 df=joblib.load('embeddings.joblib')
 
 incoming_query = input("Ask a Question: ")
@@ -30,3 +40,17 @@ max_indx = similarities.argsort()[::-1][0:top_results]
 print(max_indx)
 new_df = df.loc[max_indx] 
 print(new_df[["title", "number", "text"]])
+
+prompt=f'''I am teaching web development, here are videos subtitle chunks containing videos title, video number, start time in seconds, end time in seconds, the text at that time
+
+{new_df[["title","number","start","end","text"]].to_json()(orient="records")}
+----------------------------
+{incoming_query}
+user asking this question related to the video chunks, you have to answer where and how much content is taught in which video(in which video and at what timestamp) and guide the user to go to that particular video. If user asked unrelated question, tell him that you can only answer question related to the course
+'''
+
+response=inference(prompt)["response"]
+print(response)
+
+with open("response.txt","w") as f:
+    f.write(response)
